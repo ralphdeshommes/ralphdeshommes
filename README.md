@@ -49,7 +49,7 @@
 > Led teams at ShellHacks, Florida's largest hackathon, in 2025 and 2026. I split up the tasks, set up the project and handled deployments so the team could build in parallel.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/FAU-Incoming%20Python%20Tutor-CC0000?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAU-Python%20Tutor-CC0000?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 > Selected by FAU's Center for Teaching and Learning to tutor Python starting in Spring 2027, where I'll help students build strong fundamentals and debug their code.
