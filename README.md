@@ -60,7 +60,7 @@
 
 **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,go,swift,php,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,go,swift,html,css" />
 </p>
 
 **Technologies & Databases**
