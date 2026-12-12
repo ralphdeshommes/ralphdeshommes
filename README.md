@@ -24,8 +24,10 @@
 
 ### About Me
 
-- First in my family pursuing a college degree, working toward a B.S. in Computer Science at FAU, expected **May 2027**
-- Software Engineer Intern at **Givelify** for two summers, building internal tools and automation systems used across the engineering team
+- Grew up in Boynton Beach, Florida, and first in my family pursuing a college degree. FAU was my way into tech
+- Working toward a B.S. in Computer Science at FAU, expected **May 2027**
+- Software Engineer Intern at **Givelify** for two summers, working on fraud screening, system monitoring and onboarding
+- Looking for **new grad software engineering** roles
 - Active member of **NSBE**, and I like showing up to hackathons and tech events to keep learning
 - Currently deepening my skills in machine learning and automation
 - Feel free to reach out. Happy to talk tech, collaborate, or just connect
@@ -41,10 +43,16 @@
 > Helping grow the number of culturally responsible Black engineers who excel academically, succeed professionally, and give back to their communities.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ShellHacks-Attendee-FF6F00?style=for-the-badge&logo=hackster&logoColor=white" />
+  <img src="https://img.shields.io/badge/ShellHacks-Team%20Lead-FF6F00?style=for-the-badge&logo=hackster&logoColor=white" />
 </p>
 
-> Participated in ShellHacks, one of the largest student-run hackathons in the country, collaborating with other developers on a team project under time constraints.
+> Led teams at ShellHacks, Florida's largest hackathon, in 2025 and 2026. I split up the tasks, set up the project and handled deployments so the team could build in parallel.
+
+<p align="left">
+  <img src="https://img.shields.io/badge/FAU-Incoming%20Python%20Tutor-CC0000?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+> Selected by FAU's Center for Teaching and Learning to tutor Python starting in Spring 2027, where I'll help students build strong fundamentals and debug their code.
 
 ---
 
