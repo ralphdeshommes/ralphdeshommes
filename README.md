@@ -65,12 +65,12 @@
 
 **Technologies & Databases**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,laravel,mongodb,mysql,postgres,supabase,redis" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,laravel,mysql,postgres,mongodb,supabase" />
 </p>
 
 **Developer Tools**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,git,github,vscode,docker,gcp,jira,confluence,slack" />
+  <img src="https://skillicons.dev/icons?i=git,docker,aws,azure,gcp,cloudflare" />
 </p>
 
 ---
